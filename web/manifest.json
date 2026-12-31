@@ -1,0 +1,35 @@
+{
+    "name": "鲸鱼电子琴钢琴",
+    "short_name": "鲸鱼电子琴",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0B0908",
+    "theme_color": "#0B0908",
+    "description": "鲸鱼电子琴钢琴 — 四种钢琴音色、37 键真实采样、录音回放与节拍器。",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

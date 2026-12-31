@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 3.1 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="3.1">
+  <work>
+    <work-title>测试 MusicXML</work-title>
+  </work>
+  <part-list>
+    <score-part id="P1"><part-name>右手</part-name></score-part>
+    <score-part id="P2"><part-name>左手</part-name></score-part>
+  </part-list>
+  <part id="P1">
+    <measure number="1">
+      <attributes>
+        <divisions>480</divisions>
+        <time><beats>4</beats><beat-type>4</beat-type></time>
+        <clef><sign>G</sign><line>2</line></clef>
+      </attributes>
+      <direction placement="above">
+        <direction-type>
+          <metronome><beat-unit>quarter</beat-unit><per-minute>120</per-minute></metronome>
+        </direction-type>
+        <sound tempo="120"/>
+      </direction>
+      <!-- 0 ms: C4 + E4 chord (480 ticks each) -->
+      <note>
+        <pitch><step>C</step><octave>4</octave></pitch>
+        <duration>480</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note>
+        <chord/>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>480</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <!-- quarter rest: cursor moves 500 ms -> 1000 ms -->
+      <note>
+        <rest/>
+        <duration>480</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <!-- forward 240 ticks (250 ms): cursor 1000 -> 1250 ms -->
+      <forward>
+        <duration>240</duration>
+        <voice>1</voice>
+      </forward>
+      <!-- 1250 ms: D4 dotted quarter (720 ticks = 750 ms) -->
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>720</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+      </note>
+    </measure>
+    <measure number="2">
+      <!-- 2000 ms: A4 tied to the next A4 -> one note 2000-3000 ms -->
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>480</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="start"/></notations>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>480</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notations><tied type="stop"/></notations>
+      </note>
+      <!-- 3000 ms: B4 -->
+      <note>
+        <pitch><step>B</step><octave>4</octave></pitch>
+        <duration>480</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <!-- 3500 ms: C5 -->
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>480</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+    </measure>
+  </part>
+  <part id="P2">
+    <measure number="1">
+      <attributes>
+        <divisions>480</divisions>
+        <time><beats>4</beats><beat-type>4</beat-type></time>
+        <clef><sign>F</sign><line>4</line></clef>
+      </attributes>
+      <!-- C3 whole note: 0-2000 ms -->
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>1920</duration>
+        <voice>1</voice>
+        <type>whole</type>
+      </note>
+    </measure>
+    <measure number="2">
+      <!-- voice 1: G2 2000-3000 ms, C3 3000-4000 ms -->
+      <note>
+        <pitch><step>G</step><octave>2</octave></pitch>
+        <duration>960</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>960</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <!-- back to the start of the measure, then voice 2: E3 2000-4000 ms -->
+      <backup>
+        <duration>1920</duration>
+      </backup>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>1920</duration>
+        <voice>2</voice>
+        <type>whole</type>
+      </note>
+    </measure>
+  </part>
+</score-partwise>
