@@ -168,10 +168,3 @@ flutter build apk --debug     # 更大，调试用
 - [docs/88KEY_IMPLEMENTATION.md](docs/88KEY_IMPLEMENTATION.md) — 88 键滚动实现说明与限制
 - [docs/TONES.md](docs/TONES.md) / [docs/ASSETS.md](docs/ASSETS.md) / [docs/ICON.md](docs/ICON.md) / [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md)
 
-## 下一步（待你确认优先级）
-
-- 五线谱渲染（MusicXML）与模式一乐谱区完善
-- 模式三左右手自动定位、回放/导航联动
-- 超限曲目一键生成降八度建议 + 导出 MIDI
-- 伴奏音频、成绩历史、录音音频导出
-- 正式包名 + release 签名
